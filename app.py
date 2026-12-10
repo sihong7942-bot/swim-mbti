@@ -8,7 +8,7 @@ from google.oauth2.service_account import Credentials
 # ------------------------------------------------------------------------------
 # [설정] 배포 후 생성된 새 Streamlit 앱 주소를 여기에 입력하세요.
 # ------------------------------------------------------------------------------
-APP_URL = "https://your-swim-mbti.streamlit.app"
+APP_URL = "https://bycxmgtuqxh65ipzp8btmm.streamlit.app"
 
 # 1. 페이지 기본 설정 (모바일 최적화)
 st.set_page_config(
